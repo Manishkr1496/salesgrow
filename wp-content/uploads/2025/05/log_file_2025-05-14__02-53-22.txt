@@ -1,0 +1,32 @@
+
+---Downloaded files---
+The import files for: Main Demo were successfully downloaded!
+Initial max execution time = 6000
+Files info:
+Site URL = https://salesgrow.infinitysoftsystems.in
+Data file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-content-import-file_2025-05-14__02-53-22.xml
+Widget file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-widgets-import-file_2025-05-14__02-53-22.json
+Customizer file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-customizer-import-file_2025-05-14__02-53-22.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Sidebar : 
+
+Search - No Title - Widget already exists
+Categories - Popular Category - Widget already exists
+RS Recent Post Widget - Popular Posts - Widget already exists
+Tag Cloud - Popular Tags - Widget already exists
+RS Social Icon Widget - Share - Widget already exists
+
+Offcanvas Sidebar : 
+
+Text - No Title - Widget already exists
+Gallery - No Title - Widget already exists
+RS Contact Info - No Title - Widget already exists
+RS Social Icon Widget - No Title - Widget already exists
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!

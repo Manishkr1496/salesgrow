@@ -1,0 +1,157 @@
+
+---Downloaded files---
+The import files for: Main Demo were successfully downloaded!
+Initial max execution time = 6000
+Files info:
+Site URL = https://salesgrow.infinitysoftsystems.in
+Data file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-content-import-file_2025-05-13__09-53-33.xml
+Widget file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-widgets-import-file_2025-05-13__09-53-33.json
+Customizer file = /var/www/html/salesgrow/wp-content/uploads/2025/05/demo-customizer-import-file_2025-05-13__09-53-33.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[WARNING] Failed to import "footer-home2": Invalid post type mc4wp-form
+
+
+---Importing widgets---
+Sidebar : 
+
+Search - No Title - Imported
+Categories - Popular Category - Imported
+RS Recent Post Widget - Popular Posts - Imported
+Tag Cloud - Popular Tags - Imported
+RS Social Icon Widget - Share - Imported
+
+Offcanvas Sidebar : 
+
+Text - No Title - Imported
+Gallery - No Title - Imported
+RS Contact Info - No Title - Imported
+RS Social Icon Widget - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!

@@ -1,0 +1,21 @@
+$bodyFont:        'Space Grotesk', sans-serif;
+$titleFont:       'Space Grotesk', serif;
+$titleFont2:      'Space Grotesk', serif;
+$menuFont:        'Space Grotesk';
+$bodyColor:       #666666;
+$titleColor:      #10171e;
+$primaryColor:    #c9f31d;
+$primaryShadow:   rgba(82, 235, 44, 0.1);
+$secondaryColor:  #10171e;
+$titleColorUnit:  #10171e;
+$whiteColor:      #ffffff;
+$footer_contact:  #131c25;
+$transition:      all 0.3s ease 0s;
+
+// Mixin
+@mixin flex_asign($justify_content, $gap) {
+    display: flex;
+    align-items: center;
+    justify-content: $justify_content;
+    gap: $gap;
+}

@@ -1,0 +1,159 @@
+@import '../../common';
+
+.rs-service-list {
+    .services-inner {
+        padding: 40px 30px;
+        background-color: #f7f7f7;
+        -webkit-transition: all 0.5s ease;
+        transition: all 0.5s ease;
+        border-bottom: 1px solid #e7e7e7;
+        @include flex_asign(space-between, 30px);
+        position: relative;
+        .count_number {
+            transition: $transition;
+        }
+        .feature_img {
+            position: absolute;
+            content: '';
+            right: 50px;
+            bottom: 30px;
+            opacity: 0;
+            pointer-events: none;
+            transition: $transition;
+            z-index: 1;
+            img {
+                width: 280px;
+                height: auto;
+            }
+        }
+        .icon-wrap {
+            @include flex_asign(center, 0);
+            transition: $transition;
+            flex-shrink: 0;
+            svg {
+                width: 60px;
+                height: 60px;
+                path {
+                    fill: $primaryColor;
+                    transition: $transition;
+                }
+            }
+            i {
+                font-size: 60px;
+                color: $primaryColor;
+                line-height: 1;
+                @include flex_asign(center, 0);
+                &:after {
+                    font-size: inherit;
+                    line-height: inherit;
+                }
+            }
+        }
+        .title {
+            margin-bottom: 0px;
+            transition: $transition;
+        }
+        .subinfo {
+            transition: $transition;
+        }
+        .desc-text {
+            transition: $transition;
+            color: $bodyColor;
+            span{
+                display: block;
+                color: $titleColor;
+                margin-top: 10px;
+                line-height: 26px;
+            }
+        }
+        .btn-part {
+            @include flex_asign(center, 0);
+            transition: $transition;
+            flex-shrink: 0;
+            svg {
+                width: 15px;
+                height: 15px;
+                path {
+                    fill: $primaryColor;
+                    transition: $transition;
+                }
+            }
+            i {
+                font-size: 22px;
+                color: $primaryColor;
+                line-height: 1;
+            }
+        }
+        .top-wrapper {
+            flex-shrink: 0;
+            @include flex_asign(space-between, 20px);
+                span{
+                    display: block;
+                    line-height: 18px;
+                }
+        }
+        .bottom-wrapper {
+            @include flex_asign(space-between, 30px);
+        }
+        &:last-child {
+            margin-bottom: 0 !important;
+        }
+        &:hover {
+            .feature_img {
+                opacity: 1;
+            }
+            &::after {
+                left: 0;
+            }
+        }
+    }
+    
+    &.thumb-bg {
+        .services-inner {
+            overflow: hidden;
+            .feature_img {
+                z-index: 0;
+                top: 0;
+                width: 80%;
+                height: 100%;
+                left: -30%;
+                overflow: hidden;
+                img {
+                    width: inherit;
+                    height: inherit;
+                    object-fit: cover;
+                    object-position: center;
+                }
+            }
+            > *:not(.feature_img ) {
+                z-index: 1;
+            }
+            &.active,
+            &:hover {
+                .feature_img {
+                    left: 0;
+                    width: 100%;
+                    opacity: 1;
+                }
+            }
+        }
+    }
+    &.scrollable-yes {
+        height: 200px;
+        overflow-y: auto;
+        padding-right: 25px;
+        &::-webkit-scrollbar {
+            width: 5px;
+            border-radius: 5px;
+        }
+        &::-webkit-scrollbar-track {
+            background-color: lighten($primaryColor, 30%);
+            border-radius: 5px;
+        }
+        &::-webkit-scrollbar-thumb {
+            background-color: $titleColor;
+            border-radius: 5px;
+        }
+    }
+}
+ 

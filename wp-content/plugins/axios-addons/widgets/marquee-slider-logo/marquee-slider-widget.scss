@@ -1,0 +1,15 @@
+@import '../../common';
+
+.marquee_wrapper_logo{
+	.item-inner{
+		padding: 0 30px;
+		.rs-marquee-image {
+			flex-shrink: 0;
+		}
+		.rs-marquee-text{
+			font-size: 100px;
+			line-height: 1;
+			text-transform: uppercase;
+		}
+	}
+}
